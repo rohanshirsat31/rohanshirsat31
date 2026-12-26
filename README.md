@@ -27,4 +27,8 @@ I Am currently Working As Software Engineer at LTI Mindtree <br>I have Knowledge
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rohanshirsat31/rohanshirsat31/tree/master/0001-two-sum) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/rohanshirsat31/rohanshirsat31/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
