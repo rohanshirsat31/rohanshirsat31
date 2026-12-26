@@ -31,4 +31,5 @@ I Am currently Working As Software Engineer at LTI Mindtree <br>I have Knowledge
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/rohanshirsat31/rohanshirsat31/tree/master/0175-combine-two-tables) |
+| [0176-second-highest-salary](https://github.com/rohanshirsat31/rohanshirsat31/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
